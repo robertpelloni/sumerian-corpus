@@ -137,3 +137,7 @@ in-copyright translations as if they were a base.
   are this project's eighth text or remain bible3's layer
   (recommendation: they become this project's, with bible3's
   seed file as the import — provenance kept).
+
+## 6. The grouping this book lives in — A corpus assembled by scholarship, canonized by homework
+
+This grouping never existed as an ancient canon: it is the modern scholarly assembly (ETCSL, CDLI) of the scribal schools' set texts. Its ancient grouping principle was the edubba curriculum — canonization by copying. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
