@@ -10,6 +10,9 @@ and the rulings below are landed.
 
 ## Contents
 
+- `proverb-collections-seed.md` — the Sumerian proverb
+  collections' seed, imported byte-identical from bible3's
+  T4 apparatus (provenance in ORIGINS.md §7).
 - `ORIGINS.md` — the founding dossier: the book's origin,
   original language(s) and earliest witnesses, public-domain
   translation candidates of record, the base-text ruling
@@ -32,8 +35,7 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Base strategy — PD patchwork now + permission route priced (recommended); several texts have NO adequate public-domain translation, stated plainly in ORIGINS.md
-- Urukagina's decrees join the corpus — recommended yes
-- The proverb collections become this project's eighth text — recommended
+- Strategy: **PD patchwork now + permission route priced as research only** (ETCSL: © Oxford, permission required for book/compendium use, no published fee schedule; nobody contacted)
+- Membership: **Urukagina's decrees join; the proverb collections join** (seed imported byte-identical from bible3, provenance kept)

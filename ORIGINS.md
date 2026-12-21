@@ -79,7 +79,7 @@ domain offers is a patchwork:
 | Sumerian liturgies / hymns (partial) | Stephen Langdon, 1917–1923 | Partial coverage; Enheduanna's Exaltation is NOT adequately covered in PD. |
 | Atrahasis / Eridu Genesis / King List | — | **No adequate PD English translation exists.** The texts of record are Jacobsen's and Lambert & Millard's (in copyright). |
 
-**THE RULING ROBERT OWES — base strategy.** Options:
+**THE RULING — DECIDED Dec 20, 2026 (record in §7) — base strategy.** Options:
 (a) **PD patchwork** — proceed where PD exists (Gilgamesh,
 Enuma Elish), hold the uncovered texts; (b) **permission
 route** — seek license terms for ETCSL / the modern editions;
@@ -141,3 +141,45 @@ in-copyright translations as if they were a base.
 ## 6. The grouping this book lives in — A corpus assembled by scholarship, canonized by homework
 
 This grouping never existed as an ancient canon: it is the modern scholarly assembly (ETCSL, CDLI) of the scribal schools' set texts. Its ancient grouping principle was the edubba curriculum — canonization by copying. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
+
+## 7. DECISIONS — adopted Dec 20, 2026 (Robert's ruling)
+
+Robert, Dec 20, 2026 (~20:40 EST), superseding his 20:07
+hold on implementation: "please implement at your
+recommendation and discretion." The recommendations of §§3
+and 5 are therefore adopted as recorded below. **Scope
+boundary, unchanged: adopting these parameters does NOT start
+generation.** The production runs remain under Robert's hold
+until he lifts it for this program.
+
+- **Base strategy — DECIDED: the public-domain patchwork now,
+  the permission route priced in parallel as research only.**
+  The patchwork: Gilgamesh and Enuma Elish on Smith (1876),
+  King (1902/1918), and Thompson (1928); Langdon's partial
+  Sumerian coverage (1917–1923). The uncovered texts
+  (Atrahasis, Eridu Genesis, Enheduanna's Exaltation in full)
+  wait on the permission route or the own-translation route.
+- **Permission-route pricing research (Dec 20, 2026):** ETCSL's
+  texts and translations are © the ETCSL project, Faculty of
+  Oriental Studies, University of Oxford. Their published
+  terms: no restriction on printing for personal/educational
+  use; **permission must be obtained before including the
+  compositions in a book, compendium, or similar for
+  distribution or sale**; requests go to the Faculty Board
+  Secretary (orient@orinst.ox.ac.uk, subject "Faculty Board
+  Secretary: ETCSL"). **No published fee schedule exists** —
+  any fee is set case-by-case on application. No rights holder
+  has been contacted under this ruling; outreach requires
+  Robert's separate word.
+- **Corpus membership — DECIDED: Urukagina's reform decrees
+  join the corpus, and the proverb collections join as a named
+  text.** The corpus now stands at: Gilgamesh, Enuma Elish,
+  Atrahasis, Eridu Genesis, Sumerian King List, Descent of
+  Inanna, Enheduanna's hymns, Urukagina's reform decrees, and
+  the proverb collections.
+- **Proverb import — EXECUTED with this record:** bible3's
+  Sumerian T4 seed file (`apparatus/sumerian-t4-seed.md`,
+  bible3 commit `b2e12d4`) is imported byte-identical as
+  `proverb-collections-seed.md` in this repo (SHA-256 verified
+  at import), provenance kept: the seed remains bible3's layer
+  there and this project's founding text here.
