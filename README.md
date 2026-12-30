@@ -1,41 +1,27 @@
-# sumerian-corpus
+# sumerian-corpus — The Holier Sumerian Corpus (on completion)
 
-The Sumerian/cuneiform corpus — Gilgamesh, Enuma Elish, Atrahasis, Eridu Genesis, Sumerian King List, Descent of Inanna, Enheduanna's hymns — carried through the bible2 → 2.5 → 3 → 4 generations; the ladder's deepest stratum and bible3's Tier 4 seed-ground.
+*Documentation rewritten Dec 29, 2026 — current status and
+scope. The full dossier is `ORIGINS.md`; its DECISIONS
+record governs.*
 
-**Tradition:** Sumerian · Akkadian · **Status: STAGED, Dec 20, 2026** —
-origins + project definition only. Generation runs (the
-2 / 2.5 / 3 / 4 production) are **on hold** under Robert's
-Dec 20, 2026 direction until he lifts the hold for this program
-and the rulings below are landed.
+The Sumerian corpus — the program's oldest layer, including the proverb collections and Urukagina's decrees — carried through the bible2 method from a public-domain patchwork, with the ETCSL layer's status stated honestly.
 
-## Contents
+## Status: STAGED — generation not begun
 
-- `proverb-collections-seed.md` — the Sumerian proverb
-  collections' seed, imported byte-identical from bible3's
-  T4 apparatus (provenance in ORIGINS.md §7).
-- `ORIGINS.md` — the founding dossier: the book's origin,
-  original language(s) and earliest witnesses, public-domain
-  translation candidates of record, the base-text ruling
-  Robert owes, and how the book enters the process.
-- `BUILDER-PROMPT.md` — the canonical builder prompt (v3) with
-  this project's appendix.
-- `prompts.txt` — the canonical builder prompt v3, byte-identical
-  (13,446 B, SHA-256 33c2adec2c05d3bdb87b05061deee4af519aa06ceed6b3f7d92422ca3f9f2340).
+- **Base text (DECIDED Dec 20, 2026):** A public-domain patchwork now. The ETCSL (© Oxford) permission route is priced as research only; NO outreach has been made — it requires Robert's separate word.
+- **Slot:** the mid shelf (sixth group) in the holy-books ladder order
+  (Quran → short canons → bible4 → bible5 → bible2.5 →
+  mid shelf → Homer → giants). Nothing generates until
+  the slot arrives.
+- On completion the work is released and published in
+  full (robertpelloni.com), never ahead of completion.
+  Its own 2.5 → 3 → 4 generations follow on the family
+  pattern (registered Dec 21, 2026).
+- Print editions are on HOLD until revenue/lift.
 
-## The process (when the hold lifts)
+See `ORIGINS.md` (sources, structure, groupings, the
+DECISIONS record) and `BUILDER-PROMPT.md` (the canonical
+builder prompt v3 with this project's appendix).
 
-The bible2 method, unchanged: one folder per unit, five sections
-per unit — (1) source range, (2) reduction to the primitive
-registry, (3) rewrite built only from the reduction,
-(4) disagreements / tensions kept as data, never harmonized,
-(5) new primitives proposed. The 2.5 generation adds the trivia
-layer (the argued-over passages) at the 1,000× register; the 3
-generation combines with the NNT apparatus at 10,000×; the 4
-generation follows bible4's rule. Fidelity firewall throughout:
-base-text quotations and §3 rewrites keep their disciplined
-form; intensification lives in framing and commentary only.
-
-## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
-
-- Strategy: **PD patchwork now + permission route priced as research only** (ETCSL: © Oxford, permission required for book/compendium use, no published fee schedule; nobody contacted)
-- Membership: **Urukagina's decrees join; the proverb collections join** (seed imported byte-identical from bible3, provenance kept)
+A work of United Beats Technology Company (United Beats
+LLC). By Robert Pelloni.
